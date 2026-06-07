@@ -4,39 +4,64 @@
 
 <h1 align="center">Hi 👋, I'm Mirtalıb Hüseynov</h1>
 
-<h3 align="center">C# / ASP.NET Core Backend Developer</h3>
+<h3 align="center">.NET Backend Developer | Computer Science Educator</h3>
 
 ---
 
-### 🚀 About me
+### 👨‍💻 About Me
 
-- 🌱 I’m currently learning **Advanced .NET Core, Onion Architecture, Clean Architecture**
-- 💻 I work with **C#, ASP.NET Core, EF Core, SQL Server**
-- 🧠 Interested in **CQRS, Repository Pattern, JWT Auth, Role-Based Authorization**
-- 📫 How to reach me: **Talib2509@gmail.com**
+I am a **.NET Backend Developer** focused on building clean, scalable and secure backend systems with **ASP.NET Core**, **Entity Framework Core**, and **SQL Server**.
+
+I have experience with **RESTful APIs**, **JWT Authentication**, **ASP.NET Core Identity**, **Role-Based Authorization**, and real-time features using **SignalR**.
+
+Alongside development, I also work as a **Computer Science Educator**, teaching programming fundamentals, operating systems, and Microsoft Office applications.
 
 ---
 
-### 🛠 Languages and Tools
+### 🚀 Currently Focused On
+
+- Advanced **ASP.NET Core Backend Development**
+- **Clean Architecture** and **Onion Architecture**
+- **CQRS**, **Repository Pattern**, and **Design Patterns**
+- Secure authentication with **JWT** and **Refresh Tokens**
+- Role-based permission systems
+
+---
+
+### 🛠 Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio,git,github,mysql,postgres,docker" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio,git,github,js,html,css,bootstrap,tailwind,docker" />
 </p>
 
 ---
 
-### 🌐 Connect with me
+### ⚙️ Backend Skills
 
-<p align="left">
-  <a href="https://github.com/Talib2509">
-    <img src="https://skillicons.dev/icons?i=github" />
-  </a>
-  <a href="https://www.linkedin.com/">
-    <img src="https://skillicons.dev/icons?i=linkedin" />
-  </a>
-</p>
+- ASP.NET Core Web API / MVC
+- Entity Framework Core
+- ASP.NET Core Identity
+- JWT Authentication & Authorization
+- RESTful API Development
+- SignalR
+- LINQ
+- SQL Server
+- Swagger
+- Clean Code & SOLID Principles
 
 ---
+
+### 📌 Featured Projects
+
+| Project | Description | Tech |
+|---|---|---|
+| Social Network Application | Full-stack social platform with authentication, admin panel, real-time chat and notifications | ASP.NET Core, SQL Server, JWT, SignalR |
+| Recipe Sharing Platform | Responsive recipe sharing application with dynamic content and filtering | HTML, CSS, Bootstrap, JavaScript |
+| Role Permission System | Backend authorization system with role-based access control | ASP.NET Core Identity, JWT, RBAC |
+
+---
+
+
 
 ### 📊 GitHub Analytics
 
@@ -54,16 +79,22 @@
 
 ---
 
-### 📌 Featured Projects
+### 🌐 Connect With Me
 
-| Project | Description | Tech |
-|---|---|---|
-| CampusConnect | Student platform with auth, roles and announcements | ASP.NET Core, EF Core |
-| RealERP | ERP system with clean architecture | .NET, CQRS |
-| Auth System | JWT + Refresh Token + Role Permission System | ASP.NET Core Identity |
+<p align="left">
+  <a href="https://www.linkedin.com/in/mirtalıb-huseynov">
+    <img src="https://skillicons.dev/icons?i=linkedin" />
+  </a>
+  <a href="mailto:huseynovmirtalib28@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" />
+  </a>
+  <a href="https://github.com/Talib2509">
+    <img src="https://skillicons.dev/icons?i=github" />
+  </a>
+</p>
 
 ---
 
 <p align="center">
-  <img src="https://capsul e-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=120&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=120&section=footer" />
 </p>
