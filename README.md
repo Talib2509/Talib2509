@@ -6,15 +6,23 @@
 
 <h3 align="center">.NET Backend Developer | Computer Science Educator</h3>
 
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=850&lines=.NET+Backend+Developer;ASP.NET+Core+%7C+Entity+Framework+Core;Clean+Architecture+%7C+Onion+Architecture;JWT+Authentication+%7C+SignalR;Computer+Science+Educator" />
+</p>
+
 ---
 
 ### 👨‍💻 About Me
+
+<img align="right" width="360" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" />
 
 I am a **.NET Backend Developer** focused on building clean, scalable and secure backend systems with **ASP.NET Core**, **Entity Framework Core**, and **SQL Server**.
 
 I have experience with **RESTful APIs**, **JWT Authentication**, **ASP.NET Core Identity**, **Role-Based Authorization**, and real-time features using **SignalR**.
 
 Alongside development, I also work as a **Computer Science Educator**, teaching programming fundamentals, operating systems, and Microsoft Office applications.
+
+<br clear="right"/>
 
 ---
 
@@ -57,11 +65,8 @@ Alongside development, I also work as a **Computer Science Educator**, teaching 
 |---|---|---|
 | Social Network Application | Full-stack social platform with authentication, admin panel, real-time chat and notifications | ASP.NET Core, SQL Server, JWT, SignalR |
 | Recipe Sharing Platform | Responsive recipe sharing application with dynamic content and filtering | HTML, CSS, Bootstrap, JavaScript |
-| Role Permission System | Backend authorization system with role-based access control | ASP.NET Core Identity, JWT, RBAC |
 
 ---
-
-
 
 ### 📊 GitHub Analytics
 
@@ -94,6 +99,10 @@ Alongside development, I also work as a **Computer Science Educator**, teaching 
 </p>
 
 ---
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Thanks+for+visiting+my+profile!;Let's+build+clean+and+scalable+software." />
+</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=120&section=footer" />
